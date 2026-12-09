@@ -1,0 +1,5 @@
+out/
+node_modules/
+*.pyc
+best-pinball-game-20261208-1600-kit/
+serve.py
